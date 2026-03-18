@@ -1,6 +1,8 @@
-# Notebook
+# Floatbook
 
-A lightweight floating desktop notes app built with Flutter for Windows. Stays pinned to the top-right corner of your screen — always on top and out of the way — perfect for storing commands, snippets, and quick notes.
+> Not just a notebook — a **Floatbook**. It floats on your screen, always.
+
+A lightweight floating desktop notes app built with Flutter for Windows. Stays pinned to the top-right corner of your screen — always on top, always visible, always ready — perfect for storing commands, snippets, and quick notes without ever switching windows.
 
 ## Features
 

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(dart --version)",
+      "Bash(flutter config:*)",
+      "Read(//d/Apps/**)",
+      "Bash(flutter create:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter build:*)",
+      "Bash(Start-Process \"D:/Apps/notebook/build/windows/x64/runner/Release/notebook.exe\")"
+    ]
+  }
+}
